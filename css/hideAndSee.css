@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+#form1{
+    width: 50%;
+    background-color: aqua;
+    text-align: center;
+    padding: 5%;
+    margin: 1% auto;
+    background-image: url("../img/panther.png");
+    background-size:cover;
+    background-position: center;
+}
+#form1 div{
+    width: 100%;
+    background-color: darkkhaki;
+    margin: 2%;
+    padding: 5%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+input{
+    width: 100%;
+    padding: 3%;
+    border-radius: 5px;
+    border: none;
+}
+#button{
+    width: 30%;
+    padding: 2%;
+    background-color: rgb(91, 90, 90);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+}
+#hide1, #hide2{
+    display: block;
+    
+}
+.div_img{
+   width: 5%;
+   position: absolute;
+   cursor: pointer;
+   right: 6%;
+   top: 40%;
+   display: none;
+}
